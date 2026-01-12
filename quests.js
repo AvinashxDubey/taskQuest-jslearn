@@ -27,3 +27,6 @@ export async function getQuestsSafe(){
         return []
     }
 }
+
+// const todoQuests = getQuestsSafe()
+// todoQuests.then(quests => console.log('typa shii ive gotta do', quests))
