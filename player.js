@@ -28,10 +28,3 @@ export function createPlayer(name) {
         }
     }
 }
-
-// let playa = createPlayer("Hero");
-// console.log(playa.getStatus());
-// console.log("Earning da bread:", playa.earnCoins(10));
-// console.log("chilling:", playa.rest(5));
-// console.log("Spending that bag:", playa.spendEnergy(3));
-// console.log(playa.getStatus());

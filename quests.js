@@ -1,9 +1,4 @@
-const QUESTS = [
-  { id: 1, title: "Debug the bug", reward: 5, cost: 2, type: "dev" },
-  { id: 2, title: "Refactor the jungle", reward: 3, cost: 1, type: "dev" },
-  { id: 3, title: "Fight the deadline", reward: 8, cost: 4, type: "boss" },
-  { id: 4, title: "Ship the feature", reward: 6, cost: 3, type: "dev" }
-]
+import { QUESTS } from "./utils.js"
 
 export function getAllQuests() {
     return new Promise((resolve, reject) => {
@@ -27,6 +22,3 @@ export async function getQuestsSafe(){
         return []
     }
 }
-
-// const todoQuests = getQuestsSafe()
-// todoQuests.then(quests => console.log('typa shii ive gotta do', quests))
